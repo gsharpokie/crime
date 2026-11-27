@@ -19,7 +19,7 @@ The charts stay hidden until the third guess so they don’t give away the answe
 
 - **Gallup** annual Crime survey: “Is there more crime in the U.S. than there was a year ago, or less?” (1989–2025) and the same question about “your area” (2000–2025). Gallup didn’t ask every year. Source: https://news.gallup.com/poll/697124/crime-seen-less-serious-second-straight-year.aspx
 - **Bureau of Justice Statistics,** *Criminal Victimization, 2024* (NCJ 310547), appendix table 1: violent victimizations per 1,000 people age 12 or older, 1993–2024. 2006 is left out because BJS says it isn’t comparable. https://bjs.ojp.gov/document/cv24.pdf
-- 2025 context: BJS preliminary NCVS estimates (October 2026) and FBI figures as reported by the Associated Press (August 14, 2026).
+- 2025 context: BJS preliminary NCVS estimates (October 2026) and FBI figures as reported by Stateline (August 18, 2026).
 
 ## Updating it each year
 
