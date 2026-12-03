@@ -102,16 +102,23 @@ footer { font-size: .85rem; color: var(--muted); }
 
 /* Main landmark for screen readers; keeps the same spacing as before. */
 .wrap-main { display: grid; gap: inherit; min-width: 0; }
+
+/* accessibility helpers */
+.vh { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+.skip-link { position: absolute; left: .75rem; top: -4rem; z-index: 10000; padding: .55rem .9rem; background: #111; color: #fff; border-radius: 6px; font-weight: 600; text-decoration: none; outline: 3px solid #fff; outline-offset: 0; }
+.skip-link:focus { top: .75rem; }
+main:focus { outline: none; }
 </style>
 </head>
 <body>
+<a class="skip-link" href="#main">Skip to main content</a>
 <div class="wrap">
   <header>
     <div class="kicker">By Gwen Sharp · <a href="https://x.com/gsharpokie">@gsharpokie</a></div>
     <h1>Is Crime Up?</h1>
     <p class="lede">Every year, Gallup asks Americans whether there’s more crime in the country than there was a year ago. Before you see what they said, and what actually happened, make three guesses.</p>
   </header>
-  <main class="wrap-main">
+  <main id="main" class="wrap-main" tabindex="-1">
 
   <section class="card" id="g1" aria-live="polite">
     <div class="step">Guess 1 of 3</div>
